@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Day Counter</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+  <!-- 赤・緑：サイトヘッダー -->
+  <header class="site-header">
+
+    <!-- 赤：サイトタイトル -->
+    <div class="site-title">
+      <h1>DAY COUNTER</h1>
+    </div>
+
+    <!-- 緑：カウンターの説明 -->
+    <div class="counter-heading">
+      <h2 id="heading-title">〇〇まで</h2>
+
+      <hr class="heading-divider">
+
+      <p id="counter-memo-display"></p>
+    </div>
+
+  </header>
+
+    <!-- 下段の3エリア -->
+    <div class="main-layout">
+
+      <!-- 茶：メニュー -->
+      <aside class="menu-area">
+        <h2>MENU</h2>
+
+        <div class="setting-area">
+
+          <label for="counter-name">目標の名前</label>
+          <input
+            type="text"
+            id="counter-name"
+            placeholder="例：誕生日"
+          ><br>
+          <label for="counter-memo">目標のメモ</label>
+          <textarea
+            id="counter-memo"
+            placeholder="目標について自由にメモしてください"
+          >
+          </textarea><br>
+
+          <label for="target-date">目標の日付</label><br>
+          <input
+            type="date"
+            id="target-date"
+          >
+
+          <button id="save-button">設定を反映</button>
+
+       </div>
+      
+      <!-- テーマ選択 -->
+      <div class="theme-area">
+        <h3>テーマ選択</h3>
+
+        <label for="theme-select">表示テーマ</label>
+        <select id="theme-select">
+          <option value="normal" selected>Normal</option>
+          <option value="fireworks">Fireworks</option>
+          <option value="neon">Neon</option>
+          <option value="fantasy">Fantasy</option>
+          <option value="pixel">Pixel</option>
+        </select>
+      </div>
+      </aside>
+
+      <!-- 青：カウンター -->
+      <main class="counter-area normal">
+        
+        <p class="counter-label" id="counter-label">目標の日まで</p>
+
+        <div class="countdown">
+          <span id="days">---</span>
+          <span class="days-unit">日</span>
+        </div>
+
+        <p class="counter-message" id="counter-message">
+          あと少し！！
+        </p>
+
+      </main>
+
+      <!-- 黄：クレジット -->
+      <aside class="credit-area">
+        <h2>CREDIT</h2>
+      </aside>
+
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
